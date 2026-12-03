@@ -1,0 +1,1635 @@
+{
+  "countryID" : "ES",
+  "note" : "National and regional days only, exactly each region's column of the annex. Sub-regional days in the annex's footnotes (islands of the Canaries, Arán) are left out on purpose.",
+  "regions" : {
+    "ES-AN" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-02-28",
+        "id" : "ES-AN/andalusia-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.andalusia-day",
+        "rule" : "02-28"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-AR" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-23",
+        "id" : "ES-AR/aragon-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.aragon-day",
+        "rule" : "04-23"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-AS" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-09-08",
+        "id" : "ES-AS/asturias-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.asturias-day",
+        "rule" : "09-08"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-CB" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-07-28",
+        "id" : "ES-CB/institutions-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.institutions-day",
+        "rule" : "07-28"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-09-15",
+        "id" : "ES-CB/bien-aparecida",
+        "level" : "region",
+        "nameKey" : "holiday.es.bien-aparecida",
+        "rule" : "09-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-CE" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-05-27",
+        "id" : "ES-CE/eid-al-adha",
+        "level" : "region",
+        "nameKey" : "holiday.es.eid-al-adha",
+        "rule" : "none"
+      },
+      {
+        "date" : "2026-08-05",
+        "id" : "ES-CE/our-lady-of-africa",
+        "level" : "region",
+        "nameKey" : "holiday.es.our-lady-of-africa",
+        "rule" : "08-05"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-09-02",
+        "id" : "ES-CE/ceuta-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.ceuta-day",
+        "rule" : "09-02"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-CL" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-23",
+        "id" : "ES-CL/castile-leon-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.castile-leon-day",
+        "rule" : "04-23"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-CM" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-06",
+        "id" : "ES-CM/easter-monday",
+        "level" : "region",
+        "nameKey" : "holiday.es.easter-monday",
+        "rule" : "easter+1"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-06-04",
+        "id" : "ES-CM/corpus-christi",
+        "level" : "region",
+        "nameKey" : "holiday.es.corpus-christi",
+        "rule" : "easter+60"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-CN" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-05-30",
+        "id" : "ES-CN/canary-islands-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.canary-islands-day",
+        "rule" : "05-30"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-CT" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-06",
+        "id" : "ES-CT/easter-monday",
+        "level" : "region",
+        "nameKey" : "holiday.es.easter-monday",
+        "rule" : "easter+1"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-06-24",
+        "id" : "ES-CT/st-john",
+        "level" : "region",
+        "nameKey" : "holiday.es.st-john",
+        "rule" : "06-24"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-09-11",
+        "id" : "ES-CT/diada",
+        "level" : "region",
+        "nameKey" : "holiday.es.diada",
+        "rule" : "09-11"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      },
+      {
+        "date" : "2026-12-26",
+        "id" : "ES-CT/st-stephen",
+        "level" : "region",
+        "nameKey" : "holiday.es.st-stephen",
+        "rule" : "12-26"
+      }
+    ],
+    "ES-EX" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-09-08",
+        "id" : "ES-EX/extremadura-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.extremadura-day",
+        "rule" : "09-08"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-GA" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-03-19",
+        "id" : "ES/st-joseph",
+        "level" : "country",
+        "nameKey" : "holiday.es.st-joseph",
+        "rule" : "03-19"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-06-24",
+        "id" : "ES-GA/st-john",
+        "level" : "region",
+        "nameKey" : "holiday.es.st-john",
+        "rule" : "06-24"
+      },
+      {
+        "date" : "2026-07-25",
+        "id" : "ES/st-james",
+        "level" : "country",
+        "nameKey" : "holiday.es.st-james",
+        "rule" : "07-25"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-IB" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-03-02",
+        "id" : "ES-IB/balearic-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.balearic-day",
+        "rule" : "03-01"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-06",
+        "id" : "ES-IB/easter-monday",
+        "level" : "region",
+        "nameKey" : "holiday.es.easter-monday",
+        "rule" : "easter+1"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      },
+      {
+        "date" : "2026-12-26",
+        "id" : "ES-IB/st-stephen",
+        "level" : "region",
+        "nameKey" : "holiday.es.st-stephen",
+        "rule" : "12-26"
+      }
+    ],
+    "ES-MC" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-03-19",
+        "id" : "ES/st-joseph",
+        "level" : "country",
+        "nameKey" : "holiday.es.st-joseph",
+        "rule" : "03-19"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-06-09",
+        "id" : "ES-MC/murcia-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.murcia-day",
+        "rule" : "06-09"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-MD" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-05-02",
+        "id" : "ES-MD/madrid-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.madrid-day",
+        "rule" : "05-02"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-ML" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-03-20",
+        "id" : "ES-ML/eid-al-fitr",
+        "level" : "region",
+        "nameKey" : "holiday.es.eid-al-fitr",
+        "rule" : "none"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-05-27",
+        "id" : "ES-ML/eid-al-adha",
+        "level" : "region",
+        "nameKey" : "holiday.es.eid-al-adha",
+        "rule" : "none"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-NC" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-03-19",
+        "id" : "ES/st-joseph",
+        "level" : "country",
+        "nameKey" : "holiday.es.st-joseph",
+        "rule" : "03-19"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-06",
+        "id" : "ES-NC/easter-monday",
+        "level" : "region",
+        "nameKey" : "holiday.es.easter-monday",
+        "rule" : "easter+1"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-11-02",
+        "id" : "ES/all-saints",
+        "level" : "country",
+        "nameKey" : "holiday.es.all-saints",
+        "rule" : "11-01"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-PV" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-03-19",
+        "id" : "ES/st-joseph",
+        "level" : "country",
+        "nameKey" : "holiday.es.st-joseph",
+        "rule" : "03-19"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-06",
+        "id" : "ES-PV/easter-monday",
+        "level" : "region",
+        "nameKey" : "holiday.es.easter-monday",
+        "rule" : "easter+1"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-07-25",
+        "id" : "ES/st-james",
+        "level" : "country",
+        "nameKey" : "holiday.es.st-james",
+        "rule" : "07-25"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-RI" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-04-02",
+        "id" : "ES/maundy-thursday",
+        "level" : "country",
+        "nameKey" : "holiday.es.maundy-thursday",
+        "rule" : "easter-3"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-06",
+        "id" : "ES-RI/easter-monday",
+        "level" : "region",
+        "nameKey" : "holiday.es.easter-monday",
+        "rule" : "easter+1"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-06-09",
+        "id" : "ES-RI/la-rioja-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.la-rioja-day",
+        "rule" : "06-09"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-07",
+        "id" : "ES/constitution-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.constitution-day",
+        "rule" : "12-06"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ],
+    "ES-VC" : [
+      {
+        "date" : "2026-01-01",
+        "id" : "ES/new-year",
+        "level" : "country",
+        "nameKey" : "holiday.es.new-year",
+        "rule" : "01-01"
+      },
+      {
+        "date" : "2026-01-06",
+        "id" : "ES/epiphany",
+        "level" : "country",
+        "nameKey" : "holiday.es.epiphany",
+        "rule" : "01-06"
+      },
+      {
+        "date" : "2026-03-19",
+        "id" : "ES/st-joseph",
+        "level" : "country",
+        "nameKey" : "holiday.es.st-joseph",
+        "rule" : "03-19"
+      },
+      {
+        "date" : "2026-04-03",
+        "id" : "ES/good-friday",
+        "level" : "country",
+        "nameKey" : "holiday.es.good-friday",
+        "rule" : "easter-2"
+      },
+      {
+        "date" : "2026-04-06",
+        "id" : "ES-VC/easter-monday",
+        "level" : "region",
+        "nameKey" : "holiday.es.easter-monday",
+        "rule" : "easter+1"
+      },
+      {
+        "date" : "2026-05-01",
+        "id" : "ES/labour-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.labour-day",
+        "rule" : "05-01"
+      },
+      {
+        "date" : "2026-06-24",
+        "id" : "ES-VC/st-john",
+        "level" : "region",
+        "nameKey" : "holiday.es.st-john",
+        "rule" : "06-24"
+      },
+      {
+        "date" : "2026-08-15",
+        "id" : "ES/assumption",
+        "level" : "country",
+        "nameKey" : "holiday.es.assumption",
+        "rule" : "08-15"
+      },
+      {
+        "date" : "2026-10-09",
+        "id" : "ES-VC/valencian-community-day",
+        "level" : "region",
+        "nameKey" : "holiday.es.valencian-community-day",
+        "rule" : "10-09"
+      },
+      {
+        "date" : "2026-10-12",
+        "id" : "ES/national-day",
+        "level" : "country",
+        "nameKey" : "holiday.es.national-day",
+        "rule" : "10-12"
+      },
+      {
+        "date" : "2026-12-08",
+        "id" : "ES/immaculate-conception",
+        "level" : "country",
+        "nameKey" : "holiday.es.immaculate-conception",
+        "rule" : "12-08"
+      },
+      {
+        "date" : "2026-12-25",
+        "id" : "ES/christmas",
+        "level" : "country",
+        "nameKey" : "holiday.es.christmas",
+        "rule" : "12-25"
+      }
+    ]
+  },
+  "source" : "BOE-A-2025-21667: Resolución de 17 de octubre de 2025, de la Dirección General de Trabajo, por la que se publica la relación de fiestas laborales para el año 2026 (BOE núm. 259, 28 Oct 2025)",
+  "year" : 2026
+}
